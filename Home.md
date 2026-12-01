@@ -1,62 +1,50 @@
-Welcome to the excel-ai-skills wiki!
-<html>
-<body>
-<!--StartFragment--><h1><span>Excel AI Skills — Documentation Center</span></h1><p><span>Welcome to the official documentation of Excel AI Skills, an open-source AI Agent Skill for professional Excel automation, enterprise KPI dashboards and business analytics.</span></p><p><strong><span>Version:</span></strong><span> 2.0.0 — Enterprise Edition</span></p><ul><li><p><span>158 KPI definitions across 20 departments</span></p></li><li><p><span>18 editable Excel workbook templates</span></p></li><li><p><span>Persian, English and bilingual reporting</span></p></li><li><p><span>Jalali and Gregorian calendars</span></p></li><li><p><span>Automated testing and workbook validation</span></p></li><li><p><span>MIT open-source license</span></p></li></ul><h2><span>Documentation</span></h2>
-Section | Description
--- | --
-Installation | Install and configure AI Agent Skills
-KPI Library | Enterprise KPI definitions and calculations
-Production Engineering | Production planning, OEE, OPC and labor productivity
-Quality Management | QC, QA, SPC, AQL and CAPA
-Finance and Accounting | Financial reporting and manufacturing costs
-Warehouse and Inventory | Inventory performance and warehouse analytics
-Sales and Marketing | Commercial performance indicators
-Research and Development | Innovation and R&D indicators
-Excel Design System | Professional spreadsheet and dashboard design
-International Standards | International and Iranian regulatory references
-AI Agent Integration | Codex and compatible AI agents
-Examples and Tutorials | Practical examples and workflows
-Testing and Validation | Calculation checks and project audits
-FAQ | Frequently asked questions
+# Excel AI Skills — Documentation Center
 
-<h2><span>Quick Links</span></h2><ul><li><p><a href="https://github.com/vahabnejati-sudo/excel-ai-skills"><span>GitHub Repository</span></a></p></li><li><p><a href="https://github.com/vahabnejati-sudo/excel-ai-skills/releases/latest"><span>Latest Release</span></a></p></li><li><p><a href="https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/INSTALL.md"><span>Installation Guide</span></a></p></li><li><p><a href="https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/README.fa.md"><span>Persian Documentation</span></a></p></li><li><p><span>[KPI Catalog](https</span></p></li></ul><!--EndFragment-->
-</body>
-</html># Excel AI Skills — Documentation Center
+Open-source AI Agent Skill for Excel automation, enterprise KPI dashboards and business analytics.
 
-Welcome to the official documentation of Excel AI Skills, an open-source AI Agent Skill for professional Excel automation, enterprise KPI dashboards and business analytics.
-
-**Version:** 2.0.0 — Enterprise Edition
+## Enterprise Edition v2.0.0
 
 - 158 KPI definitions across 20 departments
 - 18 editable Excel workbook templates
-- Persian, English and bilingual reporting
+- Persian, English and bilingual support
 - Jalali and Gregorian calendars
 - Automated testing and workbook validation
-- MIT open-source license
+- MIT License
 
 ## Documentation
 
 | Section | Description |
 |---|---|
-| Installation | Install and configure AI Agent Skills |
-| KPI Library | Enterprise KPI definitions and calculations |
-| Production Engineering | Production planning, OEE, OPC and labor productivity |
+| Installation | Setup and configuration |
+| KPI Library | Enterprise KPI definitions |
+| Production Engineering | OEE, OPC, waste and productivity |
 | Quality Management | QC, QA, SPC, AQL and CAPA |
-| Finance and Accounting | Financial reporting and manufacturing costs |
-| Warehouse and Inventory | Inventory performance and warehouse analytics |
-| Sales and Marketing | Commercial performance indicators |
-| Research and Development | Innovation and R&D indicators |
-| Excel Design System | Professional spreadsheet and dashboard design |
-| International Standards | International and Iranian regulatory references |
-| AI Agent Integration | Codex and compatible AI agents |
-| Examples and Tutorials | Practical examples and workflows |
-| Testing and Validation | Calculation checks and project audits |
+| Finance and Accounting | Financial reports and costing |
+| Warehouse and Inventory | Inventory analytics |
+| Sales and Marketing | Commercial KPIs |
+| Research and Development | Innovation metrics |
+| Excel Design System | Professional dashboard design |
+| International Standards | Global and Iranian references |
+| AI Agent Integration | Codex and compatible agents |
+| Examples and Tutorials | Practical workflows |
+| Testing and Validation | Project audits |
 | FAQ | Frequently asked questions |
 
 ## Quick Links
 
-- [[GitHub Repository](https://github.com/vahabnejati-sudo/excel-ai-skills)](https://github.com/vahabnejati-sudo/excel-ai-skills)
-- [[Latest Release](https://github.com/vahabnejati-sudo/excel-ai-skills/releases/latest)](https://github.com/vahabnejati-sudo/excel-ai-skills/releases/latest)
-- [[Installation Guide](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/INSTALL.md)](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/INSTALL.md)
-- [[Persian Documentation](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/README.fa.md)](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/README.fa.md)
-- [KPI Catalog](https
+- [GitHub Repository](https://github.com/vahabnejati-sudo/excel-ai-skills)
+- [Latest Release](https://github.com/vahabnejati-sudo/excel-ai-skills/releases/latest)
+- [Installation Guide](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/INSTALL.md)
+- [Persian Documentation](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/README.fa.md)
+- [KPI Catalog](https://github.com/vahabnejati-sudo/excel-ai-skills/blob/main/assets/enterprise-kpis.csv)
+- [Community Discussions](https://github.com/vahabnejati-sudo/excel-ai-skills/discussions)
+
+## فارسی
+
+به مرکز مستندات رسمی Excel AI Skills خوش آمدید.
+
+چارچوب یکپارچه طراحی اکسل، محاسبه شاخص‌های سازمانی، تحلیل داده و داشبوردهای مدیریتی.
+
+## Important Notice
+
+Validate source data, calculations and applicable standards before operational use. Automated tests do not replace actual Microsoft Excel validation or regulatory approval.
